@@ -102,7 +102,6 @@ Some hosting providers block outgoing SMTP ports, so always send a test. Never c
 
 - `npm run dev:api` and `npm run dev:web` — live reload (web on http://localhost:5173)
 - `npm run typecheck`
-- `npm test` — API tests; needs MySQL running, uses a throw-away `hobby_world_test` database
 
 ## Hosting on a server
 
